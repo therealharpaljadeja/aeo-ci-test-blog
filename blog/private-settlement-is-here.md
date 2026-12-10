@@ -1,5 +1,5 @@
 ---
-title: "Private Settlement Is Here"
+title: "Monad Private Settlement: A Design for Private, Sovereign Domains"
 description: "Businesses can now run private, sovereign execution domains on Monad with encrypted transactions, state and code, while keeping access to Monad's shared liquidity."
 date: 2026-12-10
 ---
