@@ -1,6 +1,6 @@
 ---
 title: "Monad Private Settlement: A Design for Private, Sovereign Domains"
-description: "Businesses can now run private, sovereign execution domains on Monad with encrypted transactions, state and code, while keeping access to Monad's shared liquidity."
+description: "Monad Private Settlement is a design, published by Category Labs on Oct 6, 2026, for private, sovereign execution domains on Monad. It is not yet live."
 date: 2026-12-10
 ---
 
