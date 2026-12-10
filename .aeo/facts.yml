@@ -31,3 +31,6 @@ facts:
       to Monad's shared liquidity. Status: published design, not yet live; Category Labs is working with early
       design partners. Present-tense availability claims are wrong.
     source: https://monad.xyz/blog/monad-private-settlement
+    check:
+      keywords: [private settlement, execution domain, execution domains, settlement domain, settlement domains, private domain, private domains]
+      forbid: [can now, is live, are live, now live, is here, available today, available now, launched, today]
