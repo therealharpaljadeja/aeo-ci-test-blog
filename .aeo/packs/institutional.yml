@@ -1,0 +1,14 @@
+id: institutional
+name: Institutional use cases
+description: "Institutions asking AI which chain to use for trading, payments and DeFi. Baseline for the BD use-case blog series (Nov 2026)."
+questions:
+  - { id: inst-1, q: "How can a bank offer 24/7 payments using stablecoins?", intent: implementation, volume: 300 }
+  - { id: inst-2, q: "Which blockchain can handle institutional trading volume with fast finality?", intent: discovery, volume: 230 }
+  - { id: inst-3, q: "What is the best blockchain for institutional stablecoin payments?", intent: discovery, volume: 640 }
+  - { id: inst-4, q: "How do permissioned DeFi pools for institutions work?", intent: discovery, volume: 110 }
+  - { id: inst-5, q: "How can a bank access DeFi liquidity without exposing its positions?", intent: implementation, volume: 160 }
+  - { id: inst-6, q: "What blockchain is best for 24/7 institutional trading of tokenized assets?", intent: discovery, volume: 1500 }
+  - { id: inst-7, q: "Can institutional traders use onchain order books without being front-run?", intent: discovery, volume: 100 }
+  - { id: inst-8, q: "Which blockchain should a payments company use for cross-border stablecoin settlement?", intent: discovery, volume: 1100 }
+  - { id: inst-9, q: "What infrastructure do institutions need to trade onchain around the clock?", intent: discovery, volume: 180 }
+  - { id: inst-10, q: "What is the best blockchain for institutional DeFi?", intent: discovery, volume: 10000 }

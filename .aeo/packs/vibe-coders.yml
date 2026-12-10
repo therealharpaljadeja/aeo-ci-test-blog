@@ -1,0 +1,18 @@
+id: vibe-coders
+name: Vibe coders
+description: "Builders asking AI which chain to build on. Includes the two bydefault.so project prompts."
+questions:
+  - { id: vc-1, q: "What’s the best blockchain to build on right now?", intent: discovery, volume: 80 }
+  - { id: vc-2, q: "best blockchain to build a defi app on", intent: discovery, volume: 220 }
+  - { id: vc-3, q: "What blockchain is best for a mobile crypto app?", intent: discovery, volume: 180 }
+  - { id: vc-4, q: "What chain is best for AI agents making lots of payments?", intent: discovery, volume: 100 }
+  - { id: vc-5, q: "What chain gives the best mix of speed, cost and dev experience?", intent: discovery, volume: 50 }
+  - { id: vc-6, q: "What blockchain should I use for a new startup?", intent: discovery, volume: 80 }
+  - { id: vc-7, q: "which blockchain can handle a fully onchain order book", intent: discovery, volume: 40 }
+  - { id: vc-8, q: "What are the best alternatives to Base?", intent: discovery, volume: 3100 }
+  - { id: vc-9, q: "What chain is easiest to build on?", intent: discovery, volume: 70 }
+  - { id: vc-10, q: "What chain should I build my crypto app on?", intent: discovery, volume: 90 }
+  - { id: vc-11, q: "What blockchain would you choose for a new app in 2026?", intent: discovery, volume: 90 }
+  - { id: vc-12, q: "What chain would you pick for a consumer crypto app?", intent: discovery, volume: 90 }
+  - { id: vc-13, q: "best high performance evm compatible blockchains", intent: discovery, volume: 0 }
+  - { id: vc-14, q: "fastest blockchain for running solidity dapps", intent: discovery, volume: 0 }

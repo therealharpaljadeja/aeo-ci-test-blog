@@ -1,0 +1,8 @@
+# Tracked for AI visibility only. Never used to score pages: these are
+# investment-advice prompts, and rewarding content that targets them is a compliance risk.
+id: retail-investors
+name: Retail investors
+score: false
+questions:
+  - { id: ri-9, q: "What crypto should I buy right now?", intent: discovery, volume: 20000 }
+  # Full list lives in the visibility tracker, not here.

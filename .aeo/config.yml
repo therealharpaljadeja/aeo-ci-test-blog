@@ -1,0 +1,16 @@
+# AEO-CI config for Monad content repos. Copy this .aeo/ folder into the repo root.
+destination: blog
+content:
+  include: ["blog/**/*.md", "blog/**/*.mdx"]
+  exclude: []
+brand:
+  name: Monad
+  aliases: [Monad, MonadBFT, MonadDb]
+  officialDomains: [monad.xyz, arxiv.org, category.xyz]
+  relativeLinksAreOfficial: true
+packs: packs
+facts: facts.yml
+claude:
+  model: claude-opus-5-5
+  factsUrl: https://docs.monad.xyz/ai/current-facts.md
+# words: omitted = approved defaults (overclaims, hedges, status labels, off-list terms)

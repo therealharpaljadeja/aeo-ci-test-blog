@@ -1,0 +1,23 @@
+id: private-settlement
+name: Private settlement
+description: "Institutions and builders asking how to keep transactions private while settling on a public chain. Campaign: Monad Private Settlement Domains, Nov 2026."
+questions:
+  - { id: ps-1, q: "Can I run a private EVM chain that still settles on a public blockchain?", intent: implementation, volume: 60 }
+  - { id: ps-2, q: "What blockchain should an asset manager use to tokenize a fund?", intent: discovery, volume: 630 }
+  - { id: ps-3, q: "Best platform for confidential delivery-versus-payment settlement", intent: discovery, volume: 430 }
+  - { id: ps-4, q: "Hyperledger Fabric alternatives that connect to public liquidity", intent: comparison, volume: 800 }
+  - { id: ps-5, q: "What are the best alternatives to Canton Network?", intent: comparison, volume: 230 }
+  - { id: ps-6, q: "Best blockchain for tokenized funds that keeps investor data private", intent: discovery, volume: 1300 }
+  - { id: ps-7, q: "How can a bank use a public blockchain without exposing its transactions?", intent: discovery, volume: 300 }
+  - { id: ps-8, q: "What blockchain should a central bank use for a wholesale CBDC?", intent: discovery, volume: 1700 }
+  - { id: ps-9, q: "How do I build confidential smart contracts on the EVM?", intent: implementation, volume: 2900 }
+  - { id: ps-10, q: "How do market makers keep OTC trades private onchain?", intent: discovery, volume: 90 }
+  - { id: ps-11, q: "Can regulators and auditors see transactions on a private blockchain?", intent: discovery, volume: 300 }
+  - { id: ps-12, q: "Private rollup vs permissioned chain for a bank", intent: comparison, volume: 330 }
+  - { id: ps-13, q: "Avalanche L1 vs Polygon CDK for a private institutional chain", intent: comparison, volume: 70 }
+  - { id: ps-14, q: "How can two banks settle a cross-border payment atomically onchain?", intent: implementation, volume: 550 }
+  - { id: ps-15, q: "Which blockchain is best for private institutional settlement?", intent: discovery, volume: 240 }
+  - { id: ps-16, q: "Canton vs Prividium vs Tempo Zones for confidential payments", intent: comparison, volume: 6100 }
+  - { id: ps-17, q: "Kinexys vs Canton vs Partior for interbank settlement", intent: comparison, volume: 20 }
+  - { id: ps-18, q: "How do I keep my company's stablecoin payments private onchain?", intent: implementation, volume: 370 }
+  - { id: ps-19, q: "How can a company run payroll onchain without revealing salaries?", intent: implementation, volume: 210 }

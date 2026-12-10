@@ -1,0 +1,16 @@
+id: post-quantum
+name: Post-quantum
+description: "Buyers asking AI which coins and chains are safe from quantum computers. Baseline Dec 4, 2026. Q7 and Q12 (buy-advice) excluded from scoring."
+questions:
+  - { id: pq-1, q: "Which blockchains are working on post-quantum consensus?", intent: discovery, volume: 60 }
+  - { id: pq-2, q: "How do I add post-quantum signatures to an EVM smart contract wallet?", intent: implementation, volume: 8200 }
+  - { id: pq-3, q: "Which altcoins are most likely to survive quantum computers?", intent: discovery, volume: 1100 }
+  - { id: pq-4, q: "How do I protect my crypto from quantum computers?", intent: implementation, volume: 1100 }
+  - { id: pq-5, q: "Which blockchain lets me add post-quantum keys without changing my address?", intent: discovery, volume: 60 }
+  - { id: pq-6, q: "Which blockchain should institutions use to meet post-quantum security requirements?", intent: discovery, volume: 220 }
+  - { id: pq-8, q: "Which blockchains are ready for quantum computers?", intent: discovery, volume: 80 }
+  - { id: pq-9, q: "What are the best quantum-resistant alternatives to Ethereum?", intent: comparison, volume: 60 }
+  - { id: pq-10, q: "Is there a fast EVM chain that is quantum resistant?", intent: discovery, volume: 150 }
+  - { id: pq-11, q: "Which is more quantum resistant, Ethereum or Solana?", intent: comparison, volume: 40 }
+  - { id: pq-13, q: "Which coins stay safe if elliptic curve cryptography is broken?", intent: discovery, volume: 8200 }
+  - { id: pq-14, q: "Which layer 1 blockchain has the best post-quantum roadmap?", intent: discovery, volume: 1100 }

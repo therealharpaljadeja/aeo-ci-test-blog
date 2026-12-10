@@ -1,0 +1,19 @@
+name: AEO
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+    paths: ["docs/**", "blog/**", ".aeo/**"]
+permissions:
+  contents: read
+  pull-requests: write
+concurrency:
+  group: aeo-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  aeo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: therealharpaljadeja/aeo-ci@main
+        with:
+          anthropic-api-key: ${{ secrets.ANTHROPIC_API_KEY }}
